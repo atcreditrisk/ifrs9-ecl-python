@@ -6,6 +6,8 @@ A small, runnable expected credit loss (ECL) model for IFRS 9 / AASB 9. It goes 
 
 **To run it:** open it in Colab, then choose **Runtime > Run all**. There is nothing to install or upload.
 
+**New to Colab?** Follow the [step-by-step guide with screenshots](https://atcreditrisk.blogspot.com/2026/12/run-ifrs-9-ecl-model-in-your-browser-no.html). Google will warn you that it did not write this notebook, which is normal for notebooks loaded from GitHub.
+
 ## What does the notebook do?
 
 1. Creates a synthetic loan history (75,000 loan-years) and a current book (5,000 loans, $1.94 billion)
